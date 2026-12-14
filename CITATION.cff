@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated manuscript."
+title: "The history echo effect: Patient history increases repetition of prior diagnoses in large language models"
+type: software
+version: 0.1.0
+date-released: 2026-12-14
+authors:
+  - family-names: Zhou
+    given-names: Yi
+    corresponding: true
+    email: zhouyi@mail.sysu.edu.cn
