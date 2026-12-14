@@ -77,10 +77,6 @@ Use `--limit 10` for a small smoke run. Run `python script/<script_name>.py --he
 
 All model-facing Chinese prompts are in [`script/prompt_render.py`](script/prompt_render.py). See `REQUIREMENTS` for the output requirements and `build_prompts()` for the complete paired-input prompt.
 
-## Privacy
-
-All examples are fully synthetic. Clinical records, patient-level model outputs, and patient-level analysis records must remain in a controlled environment and must not be committed to this repository. The `data/` and `results/` directories are ignored by Git.
-
 ## Tests
 
 ```bash
